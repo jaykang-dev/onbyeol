@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/logo.png" width="96" alt="Onbyeol 로고">
+  <img src="docs/logo.png" width="96" alt="온별 로고">
 </p>
 
-<h1 align="center">Onbyeol · 온별</h1>
+<h1 align="center">온별 Onbyeol</h1>
 
 <p align="center">
-  <b>할 일, 목표, 생각 메모, 구글 캘린더를 바탕화면 위에.</b><br>
-  macOS · Windows 무료 앱 · <a href="https://onbyeol.app">onbyeol.app</a>
+  <b>할 일과 목표, 일정을 바탕화면 위에 나만의 우주로.</b><br>
+  macOS · Windows 무료 앱
 </p>
 
 <p align="center">
@@ -15,142 +15,127 @@
   <a href="https://github.com/jaykang-dev/onbyeol/releases/latest/download/Onbyeol-windows-x64.exe"><b>⬇ Windows용 다운로드</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/jaykang-dev/onbyeol/releases">모든 버전</a>
+  &nbsp;·&nbsp;
+  <a href="README.en.md">English</a>
 </p>
 
-<p align="center">
-  <a href="PRIVACY.md">개인정보 처리방침</a> · <a href="TERMS.md">이용약관</a> · <a href="LICENSE.txt">사용 조건 (라이선스)</a> · <a href="CHANGELOG.md">바뀐 점</a> · <a href="#english">English</a>
-</p>
+![바탕화면의 온별 대시보드](docs/dashboard.jpg)
 
-![바탕화면 위의 Onbyeol](docs/dashboard.jpg)
+> 화면의 내용은 모두 예시 데이터입니다.
 
 ---
 
-## 무엇을 하나요
+## 무엇을 할 수 있나요
 
-Onbyeol은 바탕화면에 깔려서, 다른 창들 아래에 늘 떠 있는 개인 대시보드예요.
-바탕화면을 볼 때마다 오늘 할 일과 내가 가는 방향이 함께 보여요.
+온별은 바탕화면에 깔려서, 바탕화면을 볼 때마다 오늘 할 일과 목표가 눈에 들어오게 해 줍니다.
 
-- **오늘 할 일 · 하지 못한 것 · 일주일 할 일** – 매일의 계획과 놓친 일을 한눈에.
-- **이달 목표 · N개월 후 목표** – 목표는 완료할 때까지 다음 달로 이어져요.
-- **생각 메모** – 체크박스 · 목록 · 굵게를 그대로 쓰는 메모. 할 일 · 목표와 서로 연결돼요.
-- **캘린더** – 구글 캘린더 일정, 내 일정, 나라별 공휴일(66개 나라).
-- **내 온별** – 목표는 행성, 할 일은 위성. 내 우주에서 목표와 할 일이 어떻게 이어지는지 보여요.
-- **관제실** – 주 · 월 · 연 단위로 얼마나 해냈는지, 목표마다 지나온 길과 별자리.
-- **북극성** – 한두 달에 한 번 도착하는 질문에 답하며 방향을 돌아봐요.
-- **이웃은하** – 같은 길을 가는 사람들과 정보를 나누는 게시판.
-- **로그인하면 동기화** – Google 계정 또는 이메일 코드로 로그인하면 여러 컴퓨터에서 같은 데이터를 써요.
-  로그인하지 않아도 모든 개인 기능을 쓸 수 있고, 그때 데이터는 내 컴퓨터에만 있어요.
-- 한국어 · English, Mac(Apple Silicon · Intel)과 Windows.
+- **첫 카드** – 시계 아래에 다음 일정과 남은 시간, 이번 주 목표 진척률, 그 일정에 이어진 목표 · 할 일 · 메모 · 사람이 한눈에 보여요.
+- **오늘 할 일 · 하지 못한 것** – 오늘 할 일을 적고, 밀린 일은 한 번에 오늘로 옮겨요.
+- **일주일 할 일 · 시간대 계획** – 요일별로 계획하고, 하루를 시간대로 나눠 배치해요. 요일 막대에 끝낸 일이 목표 색으로 쌓여요.
+- **목표와 부주제** – 이번 달 목표와 몇 달 뒤 목표를 세우고, 할 일을 목표에 연결해요. 목표마다 색이 정해지고(12색, 직접 고르기 가능), 목표 보드에서 부주제별로 계획을 옮겨요. 입력칸에 `/목표/부주제: 할 일`처럼 쓰면 바로 연결돼요.
+- **@사람** – 할 일 · 메모 · 일정에 `@민수`처럼 적으면 이름표가 붙고, 그 사람과 함께한 일을 모아 봐요. 내 일정 관리의 할 일은 줄에 마우스를 올려 **목표 · @사람** 버튼으로도 붙여요.
+- **내 별** – 설정 › 계정에서 사진 대신 쓸 별 · 행성 아이콘을 골라요. 이웃은하에서 별명 옆에 보여요.
+- **내 온별** – 나는 해, 목표는 행성, 할 일은 위성, 일정은 혜성이 되어 궤도를 도는 우주 화면이에요.
+- **관제실** – 주 · 월 · 연별로 어디에 시간을 썼는지(목표별 비율, 요일 × 목표, 지난 기간 대비)와 규칙으로 찾은 발견을 보여 줘요. 목표마다 만든 날부터의 진척 곡선 · 예상 완료일 · 남은 계획을 보고, 이룬 목표는 탐사 기록과 실제 별자리 모양으로 남아요. **연결 보기**로 무엇이든 찾아 이어진 목표 · 계획 · 일정 · 메모 · 사람을 따라가요.
+- **메모** – 제목과 본문으로 쓰고, 목표 · 계획 · 일정에 붙여요. 계획 · 일정 옆 ✎ 로 그 자리에서 쓰고, 메모 메뉴에서 목표별 · 날짜별로 모아 봐요. 메모에서 바로 할 일을 만들 수 있어요. 바탕화면의 **요즘 생각 중인 것**에는 어디에도 붙이지 않은 생각이 모여요.
+- **북극성** – 한두 달에 한 번 "왜 이 일을 하는지" 묻는 질문이 두루마리로 도착해요. 답을 남기거나, 품어 두거나, 넘길 수 있고, 선장실 보관함에서 지난 답을 다시 보고 다시 답할 수 있어요.
+- **캘린더 · 내 일정 관리** – 월별 일정과 날짜별 대시보드, 목표 · 부주제 · 계획 검색.
+- **구글 캘린더 표시** – iCal 주소를 붙여넣으면 일정을 읽어 와요.
+- **해외에서도** – 내가 만든 일정은 만든 곳의 시간대를 기억해서, 다른 나라에서는 현지 시간으로 보여요. 집 시간대와 다르면 바탕화면에 작은 집 시계가 함께 보여요.
+- **이웃은하** – 공부, 커리어, 운동, 부업, 외국어, 취미, 창업, 자유 행성에서 별명으로 정보를 나눠요. 글쓰기는 로그인이 필요하고, 12월 1일부터는 로그인 없이도 읽을 수 있어요.
+- **기기 간 동기화** – Google 계정으로 로그인하면 할 일 · 목표 · 메모 · 북극성 답과 설정 6가지(언어, 온별 이름, 내 별, 시작 화면 선택, 집 시간대, 북극성 질문 상태)를 여러 컴퓨터에서 이어서 써요. (선택)
+- **내 배치대로** – 위젯을 옮기고, 크기를 바꾸고, 숨길 수 있어요. 한국어와 영어를 지원해요.
 
-> 지금은 **무료 베타**예요. 앞으로 일부 기능이 유료 요금제(Pro)로 바뀔 수 있으며, 그 전에 미리 알려 드려요.
+| 내 일정 관리 | 설정 |
+|---|---|
+| ![내 일정 관리](docs/schedule.jpg) | ![설정](docs/settings.jpg) |
 
 ---
 
 ## 설치
 
 ### Mac
-*macOS 13 Ventura 이상 · Apple Silicon · Intel*
+*macOS 13 Ventura 이상 · Apple Silicon, Intel*
 
 1. **[Onbyeol-mac.dmg](https://github.com/jaykang-dev/onbyeol/releases/latest/download/Onbyeol-mac.dmg)** 를 내려받아 엽니다.
-2. **Onbyeol** 아이콘을 옆의 **Applications** 폴더로 끌어다 놓습니다.
+2. 열린 창의 화살표대로 **Onbyeol** 을 **Applications** 폴더로 끌어다 놓습니다.
+   디스크 이미지 안에서 바로 열었다면 앱이 **"응용 프로그램 폴더로 옮길까요?"** 하고 물어요. **옮기기**를 누르면 옮겨서 다시 열고, 디스크 이미지는 알아서 꺼내요.
 3. 응용 프로그램 폴더에서 Onbyeol을 엽니다.
 
 > **"Onbyeol을(를) 열 수 없습니다" / "확인되지 않은 개발자" 경고가 나오면** (처음 한 번만)
-> 1. 경고 창에서 **완료**(또는 취소)를 누릅니다.
-> 2. **시스템 설정 › 개인정보 보호 및 보안** 으로 가서 아래쪽의 **그래도 열기** 를 누릅니다.
-> 3. 다시 나오는 창에서 **열기** 를 누르고 Mac 암호를 입력합니다.
+> 1. 경고 창에서 **완료**(또는 **취소**)를 누릅니다.
+> 2. **시스템 설정 › 개인정보 보호 및 보안** 아래쪽에서 Onbyeol 옆의 **그래도 열기**를 누릅니다.
+> 3. **열기**를 누르고 Mac 암호를 입력합니다.
 >
-> macOS 14 이하는 Finder 에서 Onbyeol을 **Control-클릭 › 열기** 로도 열 수 있어요.
+> macOS 14 이하에서는 Finder에서 Onbyeol을 **Control-클릭 › 열기** 해도 됩니다.
 
 ### Windows
-*Windows 10 (1809 이상) · 11, 64비트*
+*Windows 10 · 11, 64비트*
 
 1. **[Onbyeol-windows-x64.exe](https://github.com/jaykang-dev/onbyeol/releases/latest/download/Onbyeol-windows-x64.exe)** 를 내려받습니다.
-2. 원하는 폴더(예: `문서`)로 옮긴 뒤 더블클릭합니다. 설치 과정 없이 이 파일 하나가 앱 전체예요.
+2. 원하는 폴더(예: `문서`)로 옮기고 더블클릭합니다. 설치 과정 없이 이 파일 하나로 실행됩니다.
 
-> **"Windows의 PC 보호" 파란 창이 나오면** (처음 한 번만)
-> **추가 정보** 를 누른 뒤 **실행** 을 누르세요.
+> **"Windows의 PC 보호" 창이 나오면** (처음 한 번만) **추가 정보 › 실행**을 누릅니다.
 >
-> "WebView2 런타임이 필요해요" 라는 안내가 나오면 안내에 따라 Microsoft 페이지에서 설치한 뒤 다시 실행하세요.
-> (Windows 11 과 최신 Windows 10 에는 이미 들어 있어요.)
+> **WebView2 런타임** 설치 안내가 나오면 Microsoft 페이지에서 설치한 뒤 다시 실행하세요.
 
-### 공식 배포처
-Onbyeol은 **이 저장소의 [Releases](https://github.com/jaykang-dev/onbyeol/releases)** 와 **[onbyeol.app](https://onbyeol.app)** 에서만 배포합니다.
-다른 사이트에서 받은 파일은 바뀌었을 수 있으니 쓰지 마세요.
-내려받은 파일이 맞는지 확인하려면 각 릴리스에 함께 올린 `SHA256SUMS.txt` 와 비교하세요.
-
-```bash
-# Mac
-shasum -a 256 Onbyeol-mac.dmg
-```
-```powershell
-# Windows (PowerShell)
-Get-FileHash .\Onbyeol-windows-x64.exe -Algorithm SHA256
-```
+온별은 아직 Apple · Microsoft 코드 서명을 받지 않아 처음 실행할 때 경고가 나옵니다. 파일은 이 페이지의 Releases에서만 받으시고, 함께 올린 `SHA256SUMS.txt` 로 파일이 같은지 확인할 수 있습니다.
 
 ---
 
-## 처음 쓸 때
+## 시작하기
 
-- 실행하면 바탕화면에 대시보드가 깔리고 **내 일정 관리** 창이 함께 열려요.
-- **로그인 (선택)**: 설정 › 계정 에서 Google 계정 또는 이메일 코드로 로그인하면 다른 컴퓨터와 동기화돼요.
-- **구글 캘린더 연결**: 설정 › 구글 캘린더 연동 의 안내대로 구글 캘린더의 *iCal 형식의 비공개 주소* 를 붙여넣으세요.
-  이 주소는 비밀번호처럼 다뤄 주세요. 누구든 이 주소가 있으면 캘린더를 볼 수 있어요.
-- **컴퓨터를 켤 때 자동 실행**: 설정 › 로그인 시 자동 실행 (Windows: Windows 시작 시 자동 실행)
-- 대시보드 때문에 바탕화면 아이콘을 누를 수 없으면 **바탕화면 클릭 통과** 를 켜세요. (Mac ⌥⌘T · Windows Ctrl+Alt+T)
-- 모니터가 여러 대면 설정 › **표시할 모니터** 에서 고를 수 있어요.
+처음 실행하면 **Google로 로그인**과 **로그인 없이 시작** 중에서 고를 수 있어요.
 
-## 업데이트
-새 버전을 내려받아 예전 앱을 바꾸면 돼요 (Mac: Applications 로 다시 끌어다 놓기, Windows: exe 파일 바꾸기). 데이터는 그대로 남아요.
-아주 오래된 버전은 동기화가 멈추고 업데이트 안내가 나올 수 있어요.
+![온별 시작 화면](docs/start.jpg)
 
-## 삭제
-자동 실행을 끄고 앱을 종료한 뒤 (Mac: 메뉴 › Onbyeol 종료, Windows: 알림 영역 아이콘 › 종료)
-Mac 은 응용 프로그램 폴더의 Onbyeol을 휴지통으로, Windows 는 exe 파일을 지우면 돼요.
-- 내 컴퓨터의 데이터까지 지우려면: Mac `~/Library/Application Support/Onbyeol/`, Windows `%APPDATA%\Onbyeol\` 폴더를 지우세요.
-- 계정과 서버에 동기화된 데이터를 지우려면: [개인정보 처리방침 › 삭제 요청](PRIVACY.md#7-데이터-삭제와-계정-삭제)을 보세요.
+1. **할 일 · 목표 적기** – 대시보드의 입력칸에 쓰고 **Enter**. 글자를 누르면 바로 고칠 수 있어요.
+2. **내 온별 보기** – 대시보드의 **내 온별** 버튼을 누르세요. 휠로 확대 · 축소하고 끌어서 움직여요. **Esc** 또는 **돌아가기**로 나옵니다.
+3. **구글 캘린더 연결 (선택)** – 구글 캘린더 설정 › 내 캘린더 › **캘린더 통합**에서 *iCal 형식의 비공개 주소*를 복사해 **설정 › 구글 캘린더 연동**에 붙여넣으세요. 이 주소는 남에게 알려 주지 마세요.
+4. **로그인 (선택)** – 시작 화면이나 **설정 › 계정 › Google로 로그인**에서 할 수 있어요. 동기화와 이웃은하를 쓸 수 있어요. 로그인하지 않아도 나머지 기능은 그대로 쓸 수 있습니다.
+5. **이웃은하** – 내 온별 왼쪽 아래 **이웃은하** 버튼 › 행성 선택 › 별명을 정해 **온별에 행성 추가하기**. 추가한 행성은 줌아웃하면 궤도에 보이고, 누르면 게시판으로 이동해요.
 
----
+> 로그인이 되지 않으면 [이메일](mailto:jaykang.dev0@gmail.com)로 알려 주세요.
+
+## 단축키
+
+| 동작 | Mac | Windows |
+|---|---|---|
+| 위젯 편집 | ⌥⌘E | Ctrl+Alt+E |
+| 내 일정 관리 | ⌘1 | Ctrl+1 |
+| 설정 | ⌘, | Ctrl+, |
+| 바탕화면 클릭 통과 | ⌥⌘T | Ctrl+Alt+T |
+| 새로고침 | ⌘R | Ctrl+R |
+| 데이터 내보내기 / 가져오기 | ⇧⌘E / ⇧⌘I | Ctrl+Shift+E / Ctrl+Shift+I |
+
+## 자주 묻는 질문
+
+**데이터는 어디에 저장되나요?**
+기본적으로 내 컴퓨터에 저장됩니다 (Mac `~/Library/Application Support/Onbyeol/`, Windows `%APPDATA%\Onbyeol\`).
+Google로 로그인하면 동기화를 위해 할 일 · 목표 · 메모 · 내 일정 · 북극성 답 등이 내 계정에만 저장됩니다. 북극성 답은 운영자에게 보내거나 다른 사람에게 공개하지 않습니다. 자세한 내용은 [개인정보처리방침](PRIVACY.md)을 확인하세요.
+
+**바탕화면 아이콘이 눌리지 않아요.**
+**바탕화면 클릭 통과**를 켜세요 (Mac ⌥⌘T, Windows Ctrl+Alt+T).
+
+**업데이트는 어떻게 하나요?**
+이 페이지에서 새 버전을 받아 기존 앱을 바꾸면 됩니다. 데이터는 그대로 남아요.
+
+**삭제는 어떻게 하나요?**
+먼저 **설정 › 데이터 › 이 기기 데이터 지우기**로 컴퓨터의 데이터를 지울 수 있어요. 그다음 자동 실행을 끄고 앱을 종료한 뒤 앱(Mac) 또는 exe(Windows)를 지웁니다. 앱만 지우면 기기 데이터는 남습니다.
+서버에 저장된 계정과 데이터 삭제는 [이메일](mailto:jaykang.dev0@gmail.com)로 요청해 주세요. 앱을 지우는 것만으로는 서버 데이터가 삭제되지 않습니다.
 
 ## 정책
 
-| 문서 | 내용 |
-|---|---|
-| [개인정보 처리방침](PRIVACY.md) | 어떤 정보를 왜 모으고, 어디에 얼마나 두며, 어떻게 지울 수 있는지 |
-| [이용약관](TERMS.md) | 계정 · 동기화 · 이웃은하(커뮤니티) · 요금제 이용 규칙 |
-| [사용 조건 (LICENSE.txt)](LICENSE.txt) | 앱 파일을 설치하고 쓰는 조건 (복사 · 수정 · 재배포 금지) |
+- [개인정보처리방침](PRIVACY.md)
+- [이용약관](TERMS.md)
+- [이웃은하 운영정책](COMMUNITY.md)
+- [사용 조건 (라이선스)](LICENSE.txt)
+- [변경 내역](CHANGELOG.md)
 
-## 문의 · 제보
-버그나 아이디어는 [Issue](https://github.com/jaykang-dev/onbyeol/issues) 로, 개인정보 · 계정 관련 요청은 **jaykang.dev0@gmail.com** 으로 보내 주세요.
-Issue 는 누구나 볼 수 있으니 이메일 주소, 캘린더 iCal 주소 같은 개인정보를 적지 마세요.
+## 문의
 
-이 저장소에는 배포 파일과 문서만 있고, 앱의 소스 코드는 공개하지 않습니다.
+버그나 아이디어는 [이슈](https://github.com/jaykang-dev/onbyeol/issues)로, 개인정보 관련 내용은 공개 이슈 대신 **jaykang.dev0@gmail.com** 으로 보내 주세요.
+
+온별은 **무료로 내려받아 쓸 수 있습니다.** 복사, 수정, 재배포, 판매, 리버스 엔지니어링은 허용되지 않습니다.
 
 © 2026 Jay.k. All rights reserved.
-
----
-
-<a id="english"></a>
-## English
-
-**Onbyeol** is a free personal dashboard for macOS and Windows that sits on your desktop wallpaper:
-to-dos, monthly goals, notes, Google Calendar, a "universe" view of how your goals and tasks connect,
-progress reports, reflective questions (Polaris) and a small community board. Sign in with Google or an
-email code to sync between computers, or use it without an account and keep everything on your computer.
-Onbyeol is currently a **free beta**; some features may move to a paid plan later, with advance notice.
-
-**Download:** [Mac (.dmg)](https://github.com/jaykang-dev/onbyeol/releases/latest/download/Onbyeol-mac.dmg) ·
-[Windows (.exe)](https://github.com/jaykang-dev/onbyeol/releases/latest/download/Onbyeol-windows-x64.exe) ·
-[All versions](https://github.com/jaykang-dev/onbyeol/releases)
-
-- **Mac** (macOS 13+, Apple Silicon and Intel): open the DMG and drag Onbyeol into Applications.
-  If macOS says it can't be opened, go to **System Settings › Privacy & Security** and click **Open Anyway**.
-- **Windows** (10 version 1809+ or 11, 64-bit): the `.exe` is the whole app, no installer. If you see
-  "Windows protected your PC", click **More info › Run anyway**.
-- Onbyeol is distributed only from this repository's Releases and [onbyeol.app](https://onbyeol.app).
-  Check downloads against `SHA256SUMS.txt` in each release.
-
-Policies: [Privacy Policy](PRIVACY.md#english) · [Terms of Service](TERMS.md#english) · [License](LICENSE.txt) · [Changelog](CHANGELOG.md)
-
-Bugs and ideas: [open an issue](https://github.com/jaykang-dev/onbyeol/issues) (it's public — don't include personal data).
-Privacy and account requests: **jaykang.dev0@gmail.com**. The app's source code is not published here.

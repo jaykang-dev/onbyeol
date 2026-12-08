@@ -1,11 +1,11 @@
 ---
-name: 아이디어 / Feature request
-about: Onbyeol을 더 좋게 만들 아이디어 / An idea to make Onbyeol better
+name: 기능 제안
+about: 있었으면 하는 기능을 알려 주세요
 labels: enhancement
 ---
 
-**Onbyeol이 무엇을 해 주면 좋겠나요? / What would you like Onbyeol to do?**
+**어떤 기능이 있으면 좋을까요?**
 
 
-**그게 왜 도움이 되나요? / Why would it help you?**
+**어떤 상황에서 필요한가요?**
 
