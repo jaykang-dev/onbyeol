@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 개인정보 · 계정 삭제 요청 / Privacy & account deletion
+    url: https://github.com/jaykang-dev/onbyeol/blob/main/PRIVACY.md#7-데이터-삭제와-계정-삭제
+    about: 공개 Issue 대신 이메일로 보내 주세요 / Please email us instead of opening a public issue.
+  - name: 다운로드 페이지 / Download page
+    url: https://onbyeol.app/#download
+    about: 최신 버전 내려받기 / Get the latest version
